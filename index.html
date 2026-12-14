@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fueled By Dreams streetwear. New arrivals and graphic boxy tees.">
+  <title>Fueled By Dreams — New Arrivals</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-menu"><span class="menu-toggle__icon" aria-hidden="true">☰</span><span class="menu-toggle__label">Menu</span></button>
+    <nav class="primary-nav" id="main-menu" data-menu aria-label="Main navigation">
+      <a class="active" href="#top">Home</a><a href="#recommendations">Collections</a><a href="#footer">About Us</a>
+    </nav>
+    <a class="header-logo" href="#top" aria-label="Fueled By Dreams home"><img src="images/hero.png" alt="Fueled By Dreams"></a>
+    <form class="search" data-search-form role="search"><label for="search">⌕</label><input id="search" type="search" placeholder="Search" aria-label="Search products"><p class="search-message" data-search-message aria-live="polite"></p></form>
+    <button class="bag" type="button" data-modal-open aria-label="Open shopping bag">▣ <span>Bag (<span data-cart-count>0</span>)</span></button>
+    <a class="account" href="#footer" aria-label="Account"></a>
+  </header>
+  <main>
+    <section class="hero" aria-label="Fueled By Dreams streetwear collection"><img src="images/hero.png" alt="Fueled By Dreams logo over a blue graphic streetwear backdrop"></section>
+    <section class="promo" aria-labelledby="promo-title"><img class="promo-art" src="images/promo-image.png" alt="Graphic tee campaign artwork"><div class="promo-copy"><h1 id="promo-title">New Arrivals</h1><a href="#featured">Shop Now <span aria-hidden="true">⟶</span></a></div></section>
+    <section class="featured" id="featured" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">New Arrivals</h2>
+      <div class="feature-layout">
+        <div class="feature-visual">
+          <div class="product-slider" data-slider aria-label="Product images">
+            <button type="button" class="slider-arrow slider-arrow--prev" data-slide-prev aria-label="Previous product image">‹</button>
+            <img class="product-slide is-active" data-slide src="images/featured-shirt.png" alt="Dark oversized graphic tee with Silent Hill artwork">
+            <img class="product-slide" data-slide src="images/promo-image.png" alt="Fueled By Dreams campaign artwork" hidden>
+            <button type="button" class="slider-arrow slider-arrow--next" data-slide-next aria-label="Next product image">›</button>
+            <p class="slide-count" data-slide-count aria-live="polite">1 / 2</p>
+          </div>
+          <div class="thumbnails"><button type="button" class="thumbnail is-active" data-slide-to="0" aria-label="Show product image 1" aria-pressed="true"><img src="images/featured-shirt.png" alt=""></button><button type="button" class="thumbnail" data-slide-to="1" aria-label="Show product image 2" aria-pressed="false"><img src="images/promo-image.png" alt=""></button></div>
+        </div>
+        <div class="product-info"><p class="eyebrow">Fueled by Dreams</p><h3>Hinako Oversized<br class="desktop-break"> Boxy Tee</h3><div class="price-rating"><p class="price">$75.00</p><p class="rating"><span>★</span> 4.5 Stars <small>(Reviews)</small></p></div>
+          <div class="product-tabs" data-tabs><div class="tab-list" role="tablist" aria-label="Product information"><button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="details">Details</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="shipping">Shipping</button></div><div class="tab-panel" role="tabpanel" data-panel="details">Heavyweight cotton, oversized boxy fit, original graphic print.</div><div class="tab-panel" role="tabpanel" data-panel="shipping" hidden>Free shipping on orders over $100. Ships in 2–4 business days.</div></div>
+          <button class="cart-button" type="button" data-add-cart>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+    <div class="ticker" aria-label="Fueled by dreams"><span>Fueled by dreams ✳</span><span>Fueled by dreams ✳</span><span>Fueled by dreams ✳</span><span>Fueled by dreams ✳</span><span>Fueled by dreams ✳</span></div>
+    <section class="recommendations" id="recommendations" aria-labelledby="recommend-heading"><h2 id="recommend-heading">You May Also Like</h2><p class="no-results" data-no-results hidden>No products match your search. Try another name.</p>
+      <div class="product-grid" data-product-grid>
+        <article class="product-card" data-product-name="FBD Oversized Boxy Tee"><a href="#featured" class="product-image"><img src="images/rec-fbd.png" alt="FBD graphic oversized tee"></a><div class="swatches"><i></i><i></i></div><div class="card-caption"><h3>FBD Oversized Boxy Tee</h3><p>Fueled by Dreams Summer Collection</p></div><p class="card-price">$40</p></article>
+        <article class="product-card" data-product-name="Skull Oversized Boxy Tee"><a href="#featured" class="product-image"><img src="images/rec-skull.png" alt="Skull graphic oversized tee"></a><div class="swatches"><i></i><i></i><i></i></div><div class="card-caption"><h3>Skull Oversized Boxy Tee</h3><p>Fueled by Dreams Summer Collection</p></div><p class="card-price">$60</p></article>
+        <article class="product-card" data-product-name="Chrome Cowboy"><a href="#featured" class="product-image"><img src="images/rec-cowboy.png" alt="Chrome Cowboy graphic tee"></a><div class="swatches"><i></i><i></i></div><div class="card-caption"><h3>Chrome Cowboy</h3><p>Fueled by Dreams Summer Collection</p></div><p class="card-price">$60</p></article>
+      </div>
+    </section>
+  </main>
+  <footer id="footer" class="site-footer">
+    <section class="faq" aria-labelledby="faq-heading"><h2 id="faq-heading">FAQ</h2><div class="accordion" data-accordion>
+      <article class="accordion-item"><h3><button type="button" data-accordion-button aria-expanded="false" aria-controls="faq-answer-1">What is your return policy?<span aria-hidden="true">+</span></button></h3><div class="accordion-content" id="faq-answer-1" data-accordion-content hidden><p>Unworn items can be returned within 30 days of delivery. Contact support to start a return.</p></div></article>
+      <article class="accordion-item"><h3><button type="button" data-accordion-button aria-expanded="false" aria-controls="faq-answer-2">How long does shipping take?<span aria-hidden="true">+</span></button></h3><div class="accordion-content" id="faq-answer-2" data-accordion-content hidden><p>Orders are prepared in 2–4 business days. Delivery time depends on your location.</p></div></article>
+      <article class="accordion-item"><h3><button type="button" data-accordion-button aria-expanded="false" aria-controls="faq-answer-3">How should I care for my tee?<span aria-hidden="true">+</span></button></h3><div class="accordion-content" id="faq-answer-3" data-accordion-content hidden><p>Wash inside out in cold water and hang dry to protect the print.</p></div></article>
+    </div></section>
+    <div class="newsletter"><h2>Stay in the Loop</h2><form data-form novalidate><label>Name<input name="name" autocomplete="name"></label><label>Email<input name="email" type="email" autocomplete="email"></label><label class="agreement"><input name="agreement" type="checkbox"> I agree to the educational processing of my information.</label><button type="submit">Subscribe</button><p class="form-message" data-form-message aria-live="polite"></p></form></div>
+    <div class="legal"><p>© 2026 Fueled By Dreams All rights reserved. Licensed product.</p><div><a href="#footer">Privacy Policy</a><a href="#footer">Terms of Service</a></div></div>
+    <div class="footer-links"><div><h2>Contact Us</h2><a href="#footer">Facebook</a><a href="#footer">Instagram</a><a href="#footer">Tiktok</a></div><div><h2>Help</h2><a href="#footer">Support</a><a href="#footer">Shipping</a></div></div>
+  </footer>
+  <div class="copyright">2026 Copyrights reserved</div>
+  <aside class="cookie-notice" data-cookie-notice aria-label="Cookie notice"><p>We use cookies to improve your experience.</p><div><button type="button" data-cookie-choice="accepted">Accept</button><button type="button" data-cookie-choice="declined">Deny</button></div></aside>
+  <dialog class="cart-modal" data-modal aria-labelledby="cart-title"><button type="button" class="modal-close" data-modal-close aria-label="Close shopping bag">×</button><h2 id="cart-title">Your Bag</h2><p data-cart-message>Your bag is empty.</p><button type="button" class="modal-shop" data-modal-close>Continue Shopping</button></dialog>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>
