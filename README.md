@@ -32,27 +32,17 @@
 7. Отправьте пустую форму, неверный email, затем корректные данные с согласием.
 8. Примите или отклоните cookie-уведомление и обновите страницу.
 
+## Ссылки
+
+- Репозиторий: https://github.com/67justfews/fbd
+- Опубликованный сайт: https://67justfews.github.io/fbd/
+
 ## Git и GitHub
 
-В терминале, открытом в этой папке, выполните:
+Репозиторий проекта уже создан: https://github.com/67justfews/fbd. Для следующего изменения подключите его к локальной копии (если remote ещё не настроен):
 
 ```bash
-git init -b main
-git add .
-git commit -m "Build interactive streetwear site"
-```
-
-Если Git не знает автора коммита, задайте имя и email только для этого репозитория:
-
-```bash
-git config user.name "Ваше Имя"
-git config user.email "you@example.com"
-```
-
-Создайте на GitHub **публичный пустой репозиторий** (без README, `.gitignore` и лицензии), затем подключите его, подставив HTTPS-адрес:
-
-```bash
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git remote add origin https://github.com/67justfews/fbd.git
 git push -u origin main
 ```
 
@@ -66,7 +56,7 @@ git push
 
 ### Публикация через GitHub Pages
 
-В репозитории откройте **Settings → Pages**. В разделе **Build and deployment** выберите **Deploy from a branch**, ветку `main`, папку `/(root)` и нажмите **Save**. После публикации GitHub покажет ссылку на сайт; откройте её в приватном окне и повторите основные сценарии.
+В репозитории выбраны **Settings → Pages → Deploy from a branch → main → /(root)**. Страница проекта опубликована по ссылке выше.
 
 ## Структура
 
@@ -79,4 +69,3 @@ README.md
 ```
 
 Все пути к стилям, скрипту и изображениям относительные, поэтому проект можно загружать в корень репозитория и публиковать через GitHub Pages.
-
